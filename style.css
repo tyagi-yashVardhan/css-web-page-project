@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.main_box {
+    background: url(photo.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+
+.btn_one {
+    color: white;
+    font-size: 30px;
+    font-weight: 700;
+    position: absolute;
+    left: 16px;
+    line-height: 60px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn_one:hover {
+    color: #00ffff;
+    transform: scale(1.1);
+}
+
+
+.sidebar_menu {
+    position: fixed;
+    height: 100vh;
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+    transition: all 0.4s ease;
+}
+
+
+.sidebar_menu .logo {
+    position: absolute;
+    width: 100%;
+    line-height: 60px;
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+}
+
+.sidebar_menu .logo a {
+    position: absolute;
+    left: 50px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.sidebar_menu .logo a:hover {
+    color: #00ffff;
+}
+
+
+.sidebar_menu .btn_two {
+    color: grey;
+    font-size: 25px;
+    line-height: 60px;
+    position: absolute;
+    left: 275px;
+    opacity: 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sidebar_menu .btn_two:hover {
+    color: white;
+    transform: rotate(90deg);
+}
+
+
+.sidebar_menu .menu {
+    position: absolute;
+    width: 100%;
+    top: 80px;
+}
+
+.sidebar_menu .menu li {
+    list-style: none;
+    margin-top: 6px;
+    padding: 14px 20px;
+    transition: 0.3s;
+}
+
+.sidebar_menu .menu li:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateX(5px);
+    border-radius: 5px;
+}
+
+.sidebar_menu .menu i,
+.sidebar_menu .menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.sidebar_menu .menu a:hover {
+    color: #00ffff;
+}
+
+.sidebar_menu .menu i {
+    padding-right: 8px;
+}
+
+
+.sidebar_menu .social_media {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.sidebar_menu .social_media i {
+    color: white;
+    opacity: 0.6;
+    font-size: 22px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.sidebar_menu .social_media i:hover {
+    opacity: 1;
+    color: #00ffff;
+    transform: scale(1.2);
+}
+
+
+#check {
+    display: none;
+}
+
+
+#check:checked ~ .sidebar_menu {
+    left: 0;
+}
